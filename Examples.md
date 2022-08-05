@@ -1,4 +1,5 @@
 ## Hello World
+### Code
 ```
 # Hello World in MASL v1.0.0
 psh 0,0,0x48
@@ -30,6 +31,10 @@ cnt 1,2,ch
 
 cnt 2,1,ch
 ```
+### Output
+```
+Hello, World!
+```
 
 ## For loop (1-9)
 ```
@@ -40,4 +45,8 @@ psh 0,2,9
 adr 0,0,0,0,0,1
 cnt 0,0,nm
 jmr 4,0,0,0,2,<
+```
+### Output
+```
+123456789
 ```
