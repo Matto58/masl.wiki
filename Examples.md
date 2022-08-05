@@ -37,6 +37,7 @@ Hello, World!
 ```
 
 ## For loop (1-9)
+### Code
 ```
 # For loop in MASL v1.0.0
 psh 0,0,0
