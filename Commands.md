@@ -1,4 +1,4 @@
-## `psh <bank>,<reg>,<num>`
+## `psh <bank>,<reg>,<num>` - Push
 Pushes number to register.
 ### Arguments:
 - `<bank>`
@@ -8,7 +8,7 @@ Pushes number to register.
 - `<num>`
     - The number to write. Can be decimal (`12`), hexadecimal (`0x0C`) or binary (`0b1100`).
 
-## `cnt <bank>,<reg>,<type>`
+## `cnt <bank>,<reg>,<type>` - Content
 Displays contents of register.
 ### Arguments:
 - `<bank>`
@@ -18,7 +18,7 @@ Displays contents of register.
 - `<type>`
     - The type of content to display. Can be `nm` (number), `ch` (character), `hx` (hex number) or `bn` (binary number).
 
-## `add <num1>,<num2>,<bank>,<reg>`
+## `add <num1>,<num2>,<bank>,<reg>` - Add
 Pushes `<num1>` + `<num2>` to register.
 ### Arguments:
 - `<num1>`
@@ -28,7 +28,7 @@ Pushes `<num1>` + `<num2>` to register.
 - `<reg>`
     - The register to push to.
 
-## `sub <num1>,<num2>,<bank>,<reg>`
+## `sub <num1>,<num2>,<bank>,<reg>` - Subtract
 Pushes `<num1>` - `<num2>` to register.
 ### Arguments:
 - `<num1>`
@@ -38,7 +38,7 @@ Pushes `<num1>` - `<num2>` to register.
 - `<reg>`
     - The register to push to.
 
-## `mul <num1>,<num2>,<bank>,<reg>`
+## `mul <num1>,<num2>,<bank>,<reg>` - Multiply
 Pushes `<num1>` × `<num2>` to register.
 ### Arguments:
 - `<num1>`
@@ -48,7 +48,7 @@ Pushes `<num1>` × `<num2>` to register.
 - `<reg>`
     - The register to push to.
 
-## `div <num1>,<num2>,<bank>,<reg>`
+## `div <num1>,<num2>,<bank>,<reg>` - Divide
 Rounds `<num1>` ÷ `<num2>` and pushes it to register.
 ### Arguments:
 - `<num1>`
@@ -58,7 +58,7 @@ Rounds `<num1>` ÷ `<num2>` and pushes it to register.
 - `<reg>`
     - The register to push to.
 
-## `mdl <num1>,<num2>,<bank>,<reg>`
+## `mdl <num1>,<num2>,<bank>,<reg>` - Modulus
 Pushes `<num1>` % `<num2>` to register.
 ### Arguments:
 - `<num1>`
@@ -68,7 +68,7 @@ Pushes `<num1>` % `<num2>` to register.
 - `<reg>`
     - The register to push to.
 
-## `jmp <line>,<side1>,<side2>,<cond_sign>`
+## `jmp <line>,<side1>,<side2>,<cond_sign>` - Jump
 Jumps to `<line>` if the condition `<side1> <cond_sign> <side2>` is true.
 ### Arguments:
 - `<line>`
@@ -78,7 +78,7 @@ Jumps to `<line>` if the condition `<side1> <cond_sign> <side2>` is true.
 - `<cond_sign>`
     - Can be `==`, `!=`, `<`, `>`, `<=` or `>=`.
 
-## `adr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+## `adr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>` - Add registers
 Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register1>`.
 ### Arguments:
 - `<bank1>`
@@ -88,7 +88,7 @@ Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register
 - `<bank3>`
 - `<register3>`
 
-## `sbr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+## `sbr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>` - Subtract registers
 Pushes `<bank2>` `<register2>` - `<bank3>` `<register3>` to `<bank1>` `<register1>`.
 ### Arguments:
 - `<bank1>`
@@ -98,7 +98,7 @@ Pushes `<bank2>` `<register2>` - `<bank3>` `<register3>` to `<bank1>` `<register
 - `<bank3>`
 - `<register3>`
 
-## `mlr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+## `mlr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>` - Multiply registers
 Pushes `<bank2>` `<register2>` × `<bank3>` `<register3>` to `<bank1>` `<register1>`.
 ### Arguments:
 - `<bank1>`
@@ -108,8 +108,8 @@ Pushes `<bank2>` `<register2>` × `<bank3>` `<register3>` to `<bank1>` `<registe
 - `<bank3>`
 - `<register3>`
 
-## `dvr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
-Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+## `dvr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>` - Divide registers
+Rounds `<bank2>` `<register2>` ÷ `<bank3>` `<register3>` and pushes it to `<bank1>` `<register1>`.
 ### Arguments:
 - `<bank1>`
 - `<register1>`
@@ -118,8 +118,8 @@ Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register
 - `<bank3>`
 - `<register3>`
 
-## `mdr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
-Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+## `mdr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>` - Modulus registers
+Pushes `<bank2>` `<register2>` % `<bank3>` `<register3>` to `<bank1>` `<register1>`.
 ### Arguments:
 - `<bank1>`
 - `<register1>`
@@ -128,7 +128,7 @@ Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register
 - `<bank3>`
 - `<register3>`
 
-## `jmr <line>,<bank1>,<register1>,<bank2>,<register2>,<cond_sign>`
+## `jmr <line>,<bank1>,<register1>,<bank2>,<register2>,<cond_sign>` - Jump with register conditioning
 Jumps to `<line>` if the condition `<bank1><register1> <cond_sign> <bank2><register2>` is true.
 ### Arguments:
 - `<bank1>`
