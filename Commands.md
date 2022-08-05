@@ -18,6 +18,17 @@ Displays contents of register.
 - `<type>`
     - The type of content to display. Can be `nm` (number), `ch` (character), `hx` (hex number) or `bn` (binary number).
 
+## `cnl <bank>,<reg>,<type>` - Content with newline
+Displays contents of register and adds a newline.
+### Arguments:
+- `<bank>`
+    - The bank to read from.
+- `<reg>`
+    - The register to read from.
+- `<type>`
+    - The type of content to display. Can be `nm` (number), `ch` (character), `hx` (hex number) or `bn` (binary number).
+
+
 ## `add <num1>,<num2>,<bank>,<reg>` - Add
 Pushes `<num1>` + `<num2>` to register.
 ### Arguments:
