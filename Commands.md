@@ -7,6 +7,7 @@ Pushes number to register.
     - The register to write `<num>` to.
 - `<num>`
     - The number to write. Can be decimal (`12`), hexadecimal (`0x0C`) or binary (`0b1100`).
+
 ## `cnt <bank>,<reg>,<type>`
 Displays contents of register.
 ### **Arguments:**
@@ -16,3 +17,13 @@ Displays contents of register.
     - The register to read from.
 - `<type>`
     - The type of content to display. Can be `nm` (number), `ch` (character), `hx` (hex number) or `bn` (binary number).
+
+## `add <num1>,<num2>,<bank>,<reg>`
+Pushes the sum of `<num1>` and `<num2>` to register.
+### **Arguments:**
+- `<num1>`
+- `<num2>`
+- `<bank>`
+    - The bank to push to.
+- `<reg>`
+    - The register to push to.
