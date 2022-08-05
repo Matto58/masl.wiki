@@ -67,3 +67,73 @@ Pushes `<num1>` % `<num2>` to register.
     - The bank to push to.
 - `<reg>`
     - The register to push to.
+
+## `jmp <line>,<side1>,<side2>,<cond_sign>`
+Jumps to <line> if the condition `<side1> <cond_sign> <side2>` is true.
+### Arguments:
+- `<line>`
+    - The line to jump to.
+- `<side1>`
+- `<side2>`
+- `<cond_sign>`
+    - Can be `==`, `!=`, `<`, `>`, `<=` or `>=`.
+
+## `adr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+### Arguments:
+- `<bank1>`
+- `<register1>`
+- `<bank2>`
+- `<register2>`
+- `<bank3>`
+- `<register3>`
+
+## `sbr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+Pushes `<bank2>` `<register2>` - `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+### Arguments:
+- `<bank1>`
+- `<register1>`
+- `<bank2>`
+- `<register2>`
+- `<bank3>`
+- `<register3>`
+
+## `mlr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+Pushes `<bank2>` `<register2>` × `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+### Arguments:
+- `<bank1>`
+- `<register1>`
+- `<bank2>`
+- `<register2>`
+- `<bank3>`
+- `<register3>`
+
+## `dvr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+### Arguments:
+- `<bank1>`
+- `<register1>`
+- `<bank2>`
+- `<register2>`
+- `<bank3>`
+- `<register3>`
+
+## `mdr <bank1>,<register1>,<bank2>,<register2>,<bank3>,<register3>`
+Pushes `<bank2>` `<register2>` + `<bank3>` `<register3>` to `<bank1>` `<register1>`.
+### Arguments:
+- `<bank1>`
+- `<register1>`
+- `<bank2>`
+- `<register2>`
+- `<bank3>`
+- `<register3>`
+
+## `jmr <line>,<bank1>,<register1>,<bank2>,<register2>,<cond_sign>`
+Jumps to <line> if the condition `<bank1><register1> <cond_sign> <bank2><register2>` is true.
+### Arguments:
+- `<bank1>`
+- `<register1>`
+- `<bank2>`
+- `<register2>`
+- `<cond_sign>`
+    - Can be `==`, `!=`, `<`, `>`, `<=` or `>=`.
