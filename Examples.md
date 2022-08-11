@@ -55,23 +55,41 @@ jmr 4,0,0,0,2,<
 ## Fibonacci sequence
 ### Code
 ```
-# Fibonacci sequence in MASL v1.0.0
-# Gets the nth number in the fibonacci sequence
-# n = bank 0, register 0
-psh 0,0,100
-psh 3,3,0
-psh 3,2,1
+# Fibonacci sequence v2 in MASL v1.0.0
+# Iterates through the Fibonacci sequence and prints the first n numbers
+# where n is located in bank 0, register 1.
+
+psh 0,0,0
+psh 0,1,100
 psh 1,0,0
 psh 1,1,1
 psh 1,2,0
+psh 3,3,0
+psh 3,2,1
+psh 3,0,9
+
 adr 1,2,1,0,1,1
-adr 1,0,1,1,3,3
-adr 1,1,1,2,3,3
-sbr 0,0,0,0,3,2
-jmr 10,0,0,3,3,>
-cnt 1,0,nm
+adr 1,0,3,3,1,1
+adr 1,1,3,3,1,2
+adr 0,0,0,0,3,2
+cnt 0,0,nm
+cnt 3,0,ch
+cnl 1,2,nm
+jmr 12,0,0,0,1,<
 ```
 ### Output
 ```
-354224848179262000000
+1       1
+2       2
+3       3
+4       5
+5       8
+```
+...
+```
+96      83621143489848430000
+97      135301852344706760000
+98      218922995834555200000
+99      354224848179262000000
+100     573147844013817200000
 ```
