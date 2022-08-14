@@ -148,3 +148,28 @@ Jumps to `<line>` if the condition `<bank1><register1> <cond_sign> <bank2><regis
 - `<register2>`
 - `<cond_sign>`
     - Can be `==`, `!=`, `<`, `>`, `<=` or `>=`.
+
+## `rng <min>,<max>,<bank>,<register>` - Random number generator
+Generates a random number between `<min>` and `<max>` and pushes it to `<bank>` `<register>`.
+### Arguments:
+- `<min>`
+- `<max>`
+- `<bank>`
+- `<register>`
+
+## `flr <filename>` - File read
+Prints out the contents of `<filename>` without newline.
+### Arguments:
+- `<filename>`
+
+## `frl <filename>` - File read with newline
+Prints out the contents of `<filename>` with newline.
+### Arguments:
+- `<filename>`
+
+## `flw <filename>,<bank>,<register>` - File write
+Writes `<bank>` `<register>` to `<filename>`. Overwrites if file exists.
+### Arguments:
+- `<filename>`
+- `<bank>`
+- `<register>`
